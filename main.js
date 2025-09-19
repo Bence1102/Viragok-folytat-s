@@ -1,5 +1,5 @@
 import { viragLista } from "./adat.js";
-import AdminViragok from "../view/admin/AdminViragok.js";
+import AdminViragok from "./view/admin/AdminViragok.js";
 import Viragok from "./view/public/Viragok.js";
 import AdminViragokController from "./Controller/AdminViragokController.js";
 import ViragokController from "./Controller/ViragokController.js";
