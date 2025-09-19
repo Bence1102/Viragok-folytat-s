@@ -1,6 +1,8 @@
 import { viragLista } from "./adat.js";
 import AdminViragok from "../view/admin/AdminViragok.js";
-import Viragok from "../view/public/Viragok.js";
+import Viragok from "./view/public/Viragok.js";
+import AdminViragokController from "./Controller/AdminViragokController.js";
+import ViragokController from "./Controller/ViragokController.js";
 
 document.getElementById("virag").addEventListener("click", () => {
     document.querySelector("article").innerHTML = ""
@@ -19,19 +21,20 @@ window.addEventListener("torol", (event) => {
 })
 
 
-
-
-import ViragokController from "./Controller/ViragokController.js";
-
 new ViragokController();
 document.getElementById("virag").addEventListener("click", () => {
     new ViragokController();
 })
 
 
-
 window.addEventListener("kivalaszt", (event) => {
     console.log(event.detail)
+});
+
+
+document.getElementById("admin").addEventListener("click", () => {
+    document.querySelector("article").innerHTML = "";
+    new AdminViragokController(document.querySelector("article"));
 });
 
 

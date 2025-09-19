@@ -28,7 +28,6 @@ export default class AdminViragok {
         this.#szuloElem.insertAdjacentHTML("beforeend",txt)
         let tbodyElem=document.querySelector("#tbody")
         this.#lista.forEach((elem, index) => {
-            // new Virag(this.#lista[index], this.#szuloElem)
             new AdminViragSor(elem, tbodyElem)
         })
 

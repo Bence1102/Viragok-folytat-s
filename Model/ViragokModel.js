@@ -1,3 +1,4 @@
+
 import {viragLista} from "../adat.js";
 export default class ViragokModel {
     #viragLista = []

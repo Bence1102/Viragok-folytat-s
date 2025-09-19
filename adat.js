@@ -7,7 +7,7 @@ export const viragLista = [
     {
         id: 2,
         nev: "őszi füzértekercs",
-        kep: "kepek/fuzertekercs.jpeg"
+        kep: "kepek/arvacska.jpg"
     },
     {
         id: 1,
@@ -17,7 +17,7 @@ export const viragLista = [
     {
         id: 2,
         nev: "őszi füzértekercs",
-        kep: "kepek/fuzertekercs.jpeg"
+        kep: "kepek/arvacska.jpg"
     },
     {
         id: 1,
@@ -27,7 +27,7 @@ export const viragLista = [
     {
         id: 2,
         nev: "őszi füzértekercs",
-        kep: "kepek/fuzertekercs.jpeg"
+        kep: "kepek/arvacska.jpg"
     }
 
 ]
